@@ -4,7 +4,7 @@ import com.microsoft.playwright.*;
 import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;
 import java.nio.file.Paths;
 
-public class FlowCompra {
+public class AgregarProductoCarrito {
 
     public static void ejecutarFlujo() {
         try (Playwright playwright = Playwright.create()) {
